@@ -1,4 +1,4 @@
-module github.com/whitenarcis/efie
+module github.com/Ninadovski/somi-visor
 
 go 1.27.4
 
